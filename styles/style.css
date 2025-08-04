@@ -1,0 +1,690 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.navbar{
+    width: 86%;
+    display: flex;
+    margin: auto;
+    padding: 15px 0;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .bank{
+    width: 160px;
+    cursor: pointer;
+    margin-top: -3;
+    margin-left: -2;
+}
+ul{
+    margin-top: -4;
+}
+
+ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 10px 16px;
+}
+
+ul li a{
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: hotpink;
+    margin-top: -3;
+    transition: .4 ease;
+}
+
+ul li a:hover{
+color: blue;
+
+}
+
+.info{
+    margin-left: 5%;
+    margin-top: 2%;
+}
+
+.info h2{
+    font-size: 50px;
+    color: black;
+
+}
+
+.info h3{
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 24px;
+}
+
+.info span{
+    color: rebeccapurple;
+}
+
+.info a {
+    text-decoration: none;
+    color: white;
+    background: black;
+    margin: 20px 0;
+    padding: 10px 10px;
+    border-radius: 10px;
+    display: inline-block;
+    transition: .4s ease;
+}
+
+.info a:hover{
+    background: rebeccapurple;
+}
+
+.image{  
+   max-width: 100%;
+    height: 60%;
+    position: absolute; 
+    right: 100px;
+    bottom: 0; 
+} 
+
+.image img{
+    position: absolute;
+    height: 140%;
+    left: 40%;
+    transform: translate(-50%);
+    bottom: 0;
+    transition: left 2s ease;
+}
+
+.image:hover .girl{
+    left: 55%;
+}
+
+.info{
+    width: 100%;
+
+}
+ .girl{
+    justify-content: right;
+ }
+
+.girl {
+    width: 100%;
+}
+
+.main{
+    display: flex;
+    gap: 5px;
+    justify-content: flex-start;
+}
+
+/* ...existing code... */
+
+/* Make images responsive */
+img.girl, img.bank {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive layout for header and info */
+@media (max-width: 768px) {
+    .main, .navbar, .info, .image {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    ul {
+        flex-direction: column;
+        padding: 0;
+    }
+    ul li {
+        margin: 10px 0;
+    }
+    .image {
+        margin-top: 20px;
+    }
+}
+
+/* ...existing code... */
+
+/* ...existing code... */
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.info, .image {
+    flex: 1 1 300px;
+    margin: 10px;
+}
+
+/* ...existing code... */
+
+.wrapper{
+    padding: 0 60px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    color: palevioletred;
+    font-size: 25px;
+}
+
+.info p{
+    font-family: "Intel One Mono", monospace;
+}
+
+.menu a{
+    list-style: none;
+    display: flex;
+    padding: 2px 5px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.menu a{
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: pink;
+    margin-top: -3;
+    transition: .4 ease;
+    margin-bottom: 20px;
+}
+.img{
+    width: 30%;
+    height: 58%;
+    position: absolute; 
+    right: 55px;
+    bottom: 0; 
+}
+.menu a{
+    display: flex;
+    margin-bottom: 20px;
+   justify-content: flex-start;
+   align-items: flex-start;
+}
+
+.nature{
+      position: absolute;
+    height: 140%;
+    left: 40%;
+    transform: translate(-50%);
+    bottom: 0;
+    transition: left 2s ease;
+}
+.nature{
+    width: 30%;
+    height: 58%;
+    position: absolute; 
+    right: 55px;
+    bottom: 0; 
+}
+
+.menu a:hover{
+background: hotpink;
+}
+
+/* ...existing code... */
+
+/* Make images responsive */
+.img, .nature, .bank {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Responsive wrapper */
+.wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Responsive navigation */
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    list-style: none;
+}
+ul li {
+    margin: 10px 15px;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+    .navbar, .aboutme, .wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    ul {
+        flex-direction: column;
+    }
+    ul li {
+        margin: 10px 0;
+    }
+    .img, .nature {
+        width: 90vw;
+        max-width: 400px;
+    }
+}
+
+/* ...existing code... */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact{
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: url(../images/pinky.jpeg);
+    background-size: cover;
+}
+
+.contact .content{
+    max-width: 800px;
+    text-align: center;
+}
+
+.contact .content h2{
+    font-size: 36px;
+    font-weight: 500;
+    color: #fff;
+
+}
+
+.contact .content p{
+    font-weight: 500;
+    color: #fff;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.container .contactinfo{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.container .contactinfo .box{
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+}
+
+.container .contactinfo .box .text{
+    display: flex;
+    margin-left: 20px;
+    font-size: 16px;
+    color: #fff;
+    flex-direction: column;
+    font-weight: 500;
+}
+
+.contactform h2{
+    font-size: 30px;
+    color: hotpink;
+    font-weight: 500;
+}
+
+ .contactform{
+    width: 40%;
+    padding: 40px;
+    background: #fff;
+ }
+
+ .contactform .inputbox{
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+ }
+
+.contactform .inputbox input,
+.contactform .inputbox textarea{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    resize: none;
+}
+.contactform .inputbox span{
+    position: absolute;
+    left: 0;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color: black;
+
+}
+
+.menu{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 16px;
+}
+
+
+/* ...existing code... */
+
+/* Make images and icons responsive */
+.bank {
+    max-width: 100px;
+    height: auto;
+}
+
+.icon i {
+    font-size: 2em;
+}
+
+/* Layout for contact section */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.contactinfo, .contactform {
+    flex: 1 1 300px;
+    min-width: 280px;
+    max-width: 400px;
+    margin: 10px;
+}
+
+/* Responsive navigation */
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    list-style: none;
+}
+ul li {
+    margin: 10px 15px;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .contactinfo, .contactform {
+        max-width: 95vw;
+    }
+    ul {
+        flex-direction: column;
+    }
+    ul li {
+        margin: 10px 0;
+    }
+    .bank {
+        max-width: 70px;
+    }
+}
+
+/* ...existing code... */
+
+
+/* ...existing code... */
+
+.certificate-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 10px;
+    flex-wrap: wrap;
+}
+
+.certificate-image img {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    object-fit: cover;
+    display: block;
+}
+
+.certificate-text {
+    max-width: 400px;
+    font-size: 1.15em;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .certificate-section {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .certificate-text {
+        max-width: 95vw;
+    }
+    .certificate-image img {
+        width: 90vw;
+        max-width: 350px;
+    }
+}
+
+/* ...existing code... */
+
+
+/* ...existing code... */
+
+.certificate-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 10px;
+    flex-wrap: wrap;
+}
+
+.certificate-image {
+    display: flex;
+    gap: 20px;
+}
+
+.certificate-image img {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    object-fit: cover;
+    display: block;
+}
+
+.certificate-text {
+    max-width: 350px;
+    font-size: 1.15em;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .certificate-section {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .certificate-image {
+        justify-content: center;
+    }
+    .certificate-text {
+        max-width: 95vw;
+    }
+    .certificate-image img {
+        width: 90vw;
+        max-width: 300px;
+    }
+}
+
+
+
+body {
+    background-color: pink; /* Soft light blue/gray */
+}
+
+
+
+
+
+.projects-section {
+    padding: 40px 10px;
+    background: #f9fafc;
+    text-align: center;
+}
+
+.projects-section h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: #2d3a4a;
+    letter-spacing: 1px;
+}
+
+.projects-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    max-width: 500px;
+    min-width: 280px;
+    padding: 18px 16px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s;
+    gap: 18px;
+}
+
+.project-card:hover {
+    box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+}
+
+.project-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    flex-shrink: 0;
+}
+
+.project-info {
+    text-align: left;
+    flex: 1;
+}
+
+.project-info h3 {
+    margin-bottom: 8px;
+    font-size: 1.15em;
+}
+
+.project-info a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.project-info a:hover {
+    color: #0d47a1;
+    text-decoration: underline;
+}
+
+.project-info p {
+    color: #444;
+    font-size: 1em;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .projects-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .project-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        max-width: 95vw;
+        gap: 12px;
+    }
+    .project-card img {
+        width: 90vw;
+        max-width: 220px;
+        height: auto;
+    }
+    .project-info {
+        text-align: center;
+    }
+}
+
+
+
+.image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+    position: static;
+    width: 100%;
+}
+
+.girl {
+    width: 220px;
+    max-width: 90vw;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .image {
+        margin: 20px 0;
+    }
+    .girl {
+        width: 90vw;
+        max-width: 300px;
+    }
+}
+
